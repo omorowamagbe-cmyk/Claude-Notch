@@ -2,25 +2,33 @@
 
 Track your Claude API usage right from your MacBook's notch.
 
+## Table of contents
+
+- [Overview](#overview)
+- [Installation](#installation)
+- [Usage](#usage)
+- [License](#license)
+
+## Overview
+
 ClaudeNotch lives in your MacBook's notch and shows real-time Claude usage stats at a glance. Hover to expand and see detailed breakdowns, swipe for usage history, and get notified when you're approaching limits.
-
-
 
 https://github.com/user-attachments/assets/cff88d74-8aeb-45f4-b82e-4e3fe1fd5f63
 
+### Features
 
+- **Live usage in the notch**: token count and reset countdown visible at all times
+- **Expanded detail view**: hover to see per-model cost breakdown, daily/monthly spend
+- **Usage history**: swipe to a GitHub-style contribution grid showing 13 weeks of token activity
+- **Session stats**: lifetime sessions, messages, peak usage hours
+- **OAuth login**: connect your Anthropic account directly
+- **Usage notifications**: alerts when approaching spend limits
+- **Launch at login**: always running in the background
+- **Extra Usage**: see the current Claude Extra Usage Promotion
 
-## Features
+### Built on BoringNotch
 
-
-- **Live usage in the notch** — token count and reset countdown visible at all times
-- **Expanded detail view** — hover to see per-model cost breakdown, daily/monthly spend
-- **Usage history** — swipe to a GitHub-style contribution grid showing 13 weeks of token activity
-- **Session stats** — lifetime sessions, messages, peak usage hours
-- **OAuth login** — connect your Anthropic account directly
-- **Usage notifications** — alerts when approaching spend limits
-- **Launch at login** — always running in the background
-- **Now with Extra Usage**- see the current Claude Extra Usage Promotion
+ClaudeNotch is built on [BoringNotch](https://github.com/TheBoredTeam/boring.notch) by [TheBoredTeam](https://github.com/TheBoredTeam). The original project provides the notch UI framework, window management, and gesture system that ClaudeNotch extends.
 
 ## Installation
 
@@ -45,12 +53,12 @@ Download the latest DMG from the [Releases page](https://github.com/hpriehle/cla
 
 3. Build and run (`Cmd + R`).
 
-## Attribution
+## Usage
 
-ClaudeNotch is built on [BoringNotch](https://github.com/TheBoredTeam/boring.notch) by [TheBoredTeam](https://github.com/TheBoredTeam). The original project provides the notch UI framework, window management, and gesture system that ClaudeNotch extends.
-
-For third-party license details, see [THIRD_PARTY_LICENSES](./THIRD_PARTY_LICENSES).
+Connect your Anthropic account with OAuth login. The notch then shows your token count and reset countdown. Hover over it to expand the detail view, and swipe to see your usage history.
 
 ## License
 
-[GNU General Public License v3.0](./LICENSE)
+ClaudeNotch is released under the GPL-3.0. See [LICENSE](./LICENSE).
+
+For third-party license details, see [THIRD_PARTY_LICENSES](./THIRD_PARTY_LICENSES).
